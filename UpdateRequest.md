@@ -1,12 +1,12 @@
 # UpdateRequest
 
 ``` swift
-public protocol UpdateRequest: ValidatableRequest
+public protocol UpdateRequest: RequestMakeable
 ```
 
 ## Inheritance
 
-[`ValidatableRequest`](/ValidatableRequest)
+[`RequestMakeable`](/RequestMakeable)
 
 ## Requirements
 
@@ -16,14 +16,20 @@ public protocol UpdateRequest: ValidatableRequest
 associatedtype Model
 ```
 
-## update(\_:on:)
+## find(on:)
 
 ``` swift
-func update(_ model: Model, on request: Request) -> EventLoopFuture<Model>
+static func find(on request: Request) -> EventLoopFuture<Model>
 ```
 
 ## validations(for:on:)
 
 ``` swift
 static func validations(for model: Model, on request: Request) -> EventLoopFuture<Validations>
+```
+
+## update(\_:on:)
+
+``` swift
+func update(_ model: Model, on request: Request) -> EventLoopFuture<Model>
 ```
