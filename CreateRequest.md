@@ -6,17 +6,11 @@ public protocol CreateRequest: ValidatableRequest
 
 ## Inheritance
 
-[`ValidatableRequest`](/ValidatableRequest)
+[`ValidatableRequest`](./ValidatableRequest)
 
 ## Requirements
 
-## Model
-
-``` swift
-associatedtype Model
-```
-
-## create(on:)
+### create(on:​)
 
 ``` swift
 func create(on request: Request) -> EventLoopFuture<Model>

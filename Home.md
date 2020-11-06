@@ -1,6 +1,6 @@
 # Protocols
 
-  - [CreateRequest](/CreateRequest)
-  - [RequestMakeable](/RequestMakeable)
-  - [UpdateRequest](/UpdateRequest)
-  - [ValidatableRequest](/ValidatableRequest)
+  - [CreateRequest](./CreateRequest)
+  - [RequestMakeable](./RequestMakeable)
+  - [UpdateRequest](./UpdateRequest)
+  - [ValidatableRequest](./ValidatableRequest)

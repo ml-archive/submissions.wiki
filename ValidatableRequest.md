@@ -6,11 +6,11 @@ public protocol ValidatableRequest: RequestMakeable
 
 ## Inheritance
 
-[`RequestMakeable`](/RequestMakeable)
+[`RequestMakeable`](./RequestMakeable)
 
 ## Requirements
 
-## validations(on:)
+### validations(on:​)
 
 ``` swift
 static func validations(on request: Request) -> EventLoopFuture<Validations>
